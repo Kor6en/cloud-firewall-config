@@ -1,4 +1,4 @@
-# hosts/ams.nft
+# hosts/osaka.nft
 # osaka 专属入站放行规则
 # 公网放行端口：22 SSH / 443 sing-box 代理
 # 本机无 Tailscale，故无 tailscale0 / UDP41641 规则

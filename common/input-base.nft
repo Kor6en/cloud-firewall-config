@@ -8,3 +8,6 @@ iif lo accept
 # ICMP / ICMPv6（ping、PMTU 发现必需，不能丢）
 ip protocol icmp accept
 ip6 nexthdr icmpv6 accept
+# DHCP 客户端（DHCPv4 广播回包 / DHCPv6 链路本地应答；OCI 虚拟路由）
+udp dport 68 accept
+udp dport 546 accept

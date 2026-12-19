@@ -13,8 +13,8 @@ HOSTFILE="$REPO/hosts/${HOST}.nft"
 cat > "$OUT" <<EOF
 #!/usr/sbin/nft -f
 # 自动生成，请勿手改。来源: firewall git repo (host: $HOST)
-# 只定义 inet host_fw 一张表；不 flush ruleset，不影响 Docker/Tailscale/Fail2ban 的动态规则
-# 旧表由 deploy.sh 在加载本文件前用 `nft delete table inet host_fw` 删除（幂等）
+# 只定义 inet host_fw 一张表；不使用 flush 指令，不影响 Docker/Tailscale/Fail2ban 的动态规则
+# 旧表由 deploy.sh 在加载本文件前删除（幂等）
 
 table inet host_fw {
     chain input {
