@@ -41,7 +41,7 @@ firewall/
 | osaka-arm（本机） | 22 SSH、80/443 npm；UDP 41641 Tailscale 直连、`tailscale0` 接口全放行；UDP 60000-61000 mosh、UDP 61001-61020 tsshd |
 | osaka / osakabeta / ams / amsbeta / amsarm | 22 SSH、443 sing-box |
 
-`common/input-base.nft` 统一放行 `ct state established,related`、`lo`、ICMP、ICMPv6、`udp dport 68`（DHCPv4 客户端）、`udp dport 546`（DHCPv6 客户端，OCI 实例必需）。2026-12-19 已更新 osaka-arm / osaka / osakabeta；amsterdam 三台下次部署前先从主仓库同步。
+`common/input-base.nft` 统一放行 `ct state established,related`、`lo`、ICMP、ICMPv6、`udp dport 68`（DHCPv4 客户端）、`udp dport 546`（DHCPv6 客户端，OCI 实例必需）。2026-12-19 已同步到全部六台（osaka-arm / osaka / osakabeta / ams / amsbeta / amsarm）。
 
 ## 维护命令速查
 
